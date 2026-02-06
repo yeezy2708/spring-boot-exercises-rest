@@ -8,9 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class SpringAndSpringBootApplication {
 
-    private final static Logger LOGGER =
-            LoggerFactory.getLogger(SpringAndSpringBootApplication.class);
-
+    private static final Logger LOGGER = LoggerFactory.getLogger(SpringAndSpringBootApplication.class);
     public static void main(String[] args) {
         SpringApplication.run(
                 SpringAndSpringBootApplication.class,
@@ -21,6 +19,7 @@ public class SpringAndSpringBootApplication {
         LOGGER.debug("I am a debug message");
         LOGGER.warn("I am a warn message");
         LOGGER.error("I am a error message");
+
     }
 
 }

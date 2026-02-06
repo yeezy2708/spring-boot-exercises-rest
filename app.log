@@ -117,3 +117,17 @@ ERROR in ch.qos.logback.core.ConsoleAppender[JSON] - No encoder set for the appe
 2024-05-04 23:56:29 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
 2024-05-04 23:56:29 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
 2024-05-04 23:56:29 [main] ERROR c.a.SpringAndSpringBootApplication - I am a error message
+2026-02-06 16:01:35 [main] INFO  c.a.SpringAndSpringBootApplication - Starting SpringAndSpringBootApplication using Java 24.0.2 with PID 1984 (/Users/yyasin/IdeaProjects/spring-boot-exercises-rest/target/classes started by yyasin in /Users/yyasin/IdeaProjects/spring-boot-exercises-rest)
+2026-02-06 16:01:35 [main] INFO  c.a.SpringAndSpringBootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-06 16:01:36 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-06 16:01:36 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-06 16:01:36 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-06 16:01:36 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-06 16:01:36 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-06 16:01:36 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1534 ms
+2026-02-06 16:01:37 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-06 16:01:37 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-02-06 16:01:37 [main] INFO  c.a.SpringAndSpringBootApplication - Started SpringAndSpringBootApplication in 3.914 seconds (process running for 8.043)
+2026-02-06 16:01:37 [main] INFO  c.a.SpringAndSpringBootApplication - Hello World
+2026-02-06 16:01:37 [main] WARN  c.a.SpringAndSpringBootApplication - I am a warn message
+2026-02-06 16:01:37 [main] ERROR c.a.SpringAndSpringBootApplication - I am a error message
