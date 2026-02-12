@@ -1,4 +1,4 @@
-package com.amigoscode.exception;
+package com.yahyacodes.exception;
 
 import java.time.ZonedDateTime;
 import java.util.List;

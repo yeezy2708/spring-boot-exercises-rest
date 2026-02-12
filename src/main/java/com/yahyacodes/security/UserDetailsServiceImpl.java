@@ -1,4 +1,4 @@
-package com.amigoscode.security;
+package com.yahyacodes.security;
 
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

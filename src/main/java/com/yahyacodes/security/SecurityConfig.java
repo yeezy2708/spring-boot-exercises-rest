@@ -1,5 +1,5 @@
 
-package com.amigoscode.security;
+package com.yahyacodes.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -39,7 +39,7 @@ public class SecurityConfig {
             PasswordEncoder passwordEncoder
     ) {
         UserDetails userDetails = User.builder()
-                .username("amigoscode")
+                .username("yahyacodes")
                 .password(passwordEncoder.encode("password"))
                 .roles("ADMIN")
                 .build();

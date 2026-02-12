@@ -1,3 +1,3 @@
-package com.amigoscode;
+package com.yahyacodes;
 
 public enum SortingOrder {ASC, DESC}

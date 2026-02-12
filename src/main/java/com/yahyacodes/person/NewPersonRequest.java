@@ -1,4 +1,4 @@
-package com.amigoscode.person;
+package com.yahyacodes.person;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.Min;

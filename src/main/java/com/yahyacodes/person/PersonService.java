@@ -1,14 +1,12 @@
-package com.amigoscode.person;
+package com.yahyacodes.person;
 
-import com.amigoscode.SortingOrder;
-import com.amigoscode.exception.DuplicateResourceException;
-import com.amigoscode.exception.ResourceNotFoundException;
+import com.yahyacodes.SortingOrder;
+import com.yahyacodes.exception.DuplicateResourceException;
+import com.yahyacodes.exception.ResourceNotFoundException;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
-import java.util.Comparator;
 import java.util.List;
-import java.util.stream.Collectors;
 
 @Service
 public class PersonService {

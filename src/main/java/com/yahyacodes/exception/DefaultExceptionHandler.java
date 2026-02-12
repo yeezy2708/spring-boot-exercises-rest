@@ -1,4 +1,4 @@
-package com.amigoscode.exception;
+package com.yahyacodes.exception;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.context.support.DefaultMessageSourceResolvable;

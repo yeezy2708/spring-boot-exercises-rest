@@ -1,4 +1,4 @@
-package com.amigoscode.person;
+package com.yahyacodes.person;
 
 import org.springframework.stereotype.Repository;
 

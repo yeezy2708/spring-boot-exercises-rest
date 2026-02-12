@@ -1,6 +1,6 @@
-package com.amigoscode.person;
+package com.yahyacodes.person;
 
-import com.amigoscode.SortingOrder;
+import com.yahyacodes.SortingOrder;
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.ConstraintViolationException;
 import jakarta.validation.Valid;
@@ -9,10 +9,7 @@ import jakarta.validation.constraints.Positive;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.Comparator;
 import java.util.List;
-import java.util.Optional;
-import java.util.Set;
 
 @RestController
 @RequestMapping("api/v1/persons")

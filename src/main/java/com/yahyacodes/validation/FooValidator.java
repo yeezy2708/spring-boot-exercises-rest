@@ -1,4 +1,4 @@
-package com.amigoscode.validation;
+package com.yahyacodes.validation;
 
 import jakarta.validation.ConstraintValidator;
 import jakarta.validation.ConstraintValidatorContext;

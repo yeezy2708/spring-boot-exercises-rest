@@ -1,4 +1,4 @@
-package com.amigoscode.exception;
+package com.yahyacodes.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
     public ResourceNotFoundException(String message) {
